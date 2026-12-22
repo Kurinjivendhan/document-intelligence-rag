@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Local storage
+**/storage/uploads/
+**/storage/chroma_db/
+**/*.db
+
+# Node
+node_modules/
+dist/
+.next/
+
+# Environment files
+.env.*
+!.env.example

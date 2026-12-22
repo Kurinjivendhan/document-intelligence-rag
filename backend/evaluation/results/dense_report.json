@@ -1,0 +1,794 @@
+{
+  "summary": {
+    "mode": "dense",
+    "dataset": "doclens-resume-rag-eval-v1",
+    "total_cases": 11,
+    "retrieval_evaluated_cases": 10,
+    "gen_k": 1,
+    "retrieval": {
+      "@1": {
+        "precision": 0.7,
+        "recall": 0.65,
+        "mrr": 0.7
+      },
+      "@2": {
+        "precision": 0.55,
+        "recall": 1.0,
+        "mrr": 0.85
+      },
+      "@3": {
+        "precision": 0.3667,
+        "recall": 1.0,
+        "mrr": 0.85
+      }
+    },
+    "generation": {
+      "avg_faithfulness_1_to_5": 5.0,
+      "avg_faithfulness_norm": 1.0,
+      "avg_relevance_1_to_5": 4.6364,
+      "avg_relevance_norm": 0.9091
+    },
+    "avg_retrieval_ms": 673.1273,
+    "timestamp": "2026-12-22T06:22:30.174808+00:00"
+  },
+  "cases": [
+    {
+      "id": "q1_degree_cgpa",
+      "category": "factual",
+      "question": "Which college did Kurinji Vendhan attend for his B.Tech, what was his major, and what was his CGPA?",
+      "expected_answer": "He attended Jeppiaar Institute Of Technology (Autonomous) in Sriperumbudur, Tamil Nadu, earning a Bachelor of Technology in Artificial Intelligence and Data Science (Oct. 2022 \u2013 May 2026) with a CGPA of 7.5.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 0
+        }
+      ],
+      "retrieval_ms": 654.6,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 0,
+          "similarity": 0.7716
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 1,
+          "similarity": 0.6881
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.6204
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document, Kurinji Vendhan attended **Jeppiaar Institute Of Technology (Autonomous)** for his B.Tech. His major was **Artificial Intelligence and Data Science**, and his CGPA was **7.5**.",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "Every claim in the generated answer is directly supported by the retrieved context.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "The answer accurately and completely addresses all parts of the user's question.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q2_contact_info",
+      "category": "lexical",
+      "question": "What is the candidate's phone number and email address?",
+      "expected_answer": "Phone number: 9360827144. Email address: kurinjivendhan31@gmail.com.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 0
+        }
+      ],
+      "retrieval_ms": 669.8,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 0,
+          "similarity": 0.6271
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 1,
+          "similarity": 0.6211
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 2,
+          "similarity": 0.5885
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document, Kurinji Vendhan's contact details are:\n* **Phone number:** 9360827144\n* **Email address:** kurinjivendhan31@gmail.com",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "Every factual claim in the generated answer is directly supported by the retrieved context.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "The answer directly, accurately, and completely provides the candidate's phone number and email address.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q3_sslc_percentage",
+      "category": "lexical",
+      "question": "What percentage did Kurinji score in Senior Secondary (SSLC) and during which dates?",
+      "expected_answer": "He scored 95% in Senior Secondary (SSLC) at Bharathidaasan Matric Higher Secondary School from June 2019 to May 2020.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 1
+        }
+      ],
+      "retrieval_ms": 649.9,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 0,
+          "similarity": 0.6766
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 1,
+          "similarity": 0.6627
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.5952
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0.0,
+          "hits": 0.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 0.5,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 0.5,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document, Kurinji's Higher Secondary (HSC) percentage is 74.83%, obtained from Oct. 2020 \u2013 May 2022. \n\nThe document does not provide a specific score or percentage for \"Senior Secondary (SSLC),\" as the text cuts off after mentioning \"Senior\" under the education section.",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "The generated answer correctly notes that the retrieved context cuts off and does not contain the SSLC score.",
+          "relevance_score": 3,
+          "relevance_normalized": 0.5,
+          "relevance_reason": "It partially answers the question by stating the context lacks the SSLC information, though it misses the expected answer facts due to missing context.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q4_tech_stack_db",
+      "category": "factual",
+      "question": "Which programming languages, database, and version control tools are listed under Technical Skills?",
+      "expected_answer": "Languages: Python, JavaScript, SQL. Database: Oracle SQL. Version Control: Git and GitHub.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 1
+        }
+      ],
+      "retrieval_ms": 1123.9,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 1,
+          "similarity": 0.7097
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 2,
+          "similarity": 0.6967
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.6913
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document, the technical skills listed are:\n\n* **Languages:** Python, JavaScript, SQL\n* **Database:** Oracle SQL\n* **Version Control:** Git, GitHub",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "Every claim in the generated answer is directly supported by the retrieved context.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "The answer directly, accurately, and completely responds to the user's question.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q5_expense_endpoints",
+      "category": "lexical",
+      "question": "How many REST API endpoints were built for the Expense Tracker and what tool tested them?",
+      "expected_answer": "The Expense Tracker implemented CRUD functionality using 9 REST API endpoints, tested with Postman.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 1
+        }
+      ],
+      "retrieval_ms": 644.5,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 2,
+          "similarity": 0.7343
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 1,
+          "similarity": 0.6869
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.6642
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0.0,
+          "hits": 0.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 0.5,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 0.5,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document context, there is no mention of the number of REST API endpoints built for the Expense Tracker. However, the document states that **Postman** was used for testing (under the Postman section associated with integrating the React frontend with Django REST APIs).",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "The generated answer accurately reflects the lack of information in the context regarding the endpoint count while correctly identifying the testing tool.",
+          "relevance_score": 3,
+          "relevance_normalized": 0.5,
+          "relevance_reason": "It partially answers the question by identifying the testing tool, but fails to provide the number of REST API endpoints because the information is missing from the context.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q6_crm_modules_exports",
+      "category": "paraphrase",
+      "question": "How can users export reports from the customer management application, and what core modules does it cover?",
+      "expected_answer": "The CRM system has 5 core modules: customers, leads, opportunities, orders, and reports. It supports 3 export formats: CSV, Excel, and PDF.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 2
+        }
+      ],
+      "retrieval_ms": 625.4,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.6409
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 2,
+          "similarity": 0.6288
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 0,
+          "similarity": 0.5476
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0.0,
+          "hits": 0.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 0.5,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 0.5,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document context, there is no mention of a \"customer management application,\" how users can export reports from it, or the core modules it covers. Therefore, I cannot answer this question using the available document.",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "The generated answer correctly identifies that the retrieved context lacks information about the customer management application.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "The generated answer appropriately states it cannot answer the question due to missing context.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q7_crm_date",
+      "category": "factual",
+      "question": "When was the CRM System project completed and what technologies were used?",
+      "expected_answer": "The CRM System was completed in Feb 2026 using Django, HTML/CSS, JavaScript, and Oracle SQL.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 2
+        }
+      ],
+      "retrieval_ms": 541.9,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 2,
+          "similarity": 0.7182
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.669
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 0,
+          "similarity": 0.6378
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document context:\n\n* **Completion Date:** February 2026 (Feb 2026)\n* **Technologies Used:** Django, HTML/CSS, JavaScript, and Oracle SQL",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "Every factual claim is directly supported by the retrieved context.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "Directly and completely answers both parts of the user's question using the exact details from the context.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q8_qspiders_training",
+      "category": "lexical",
+      "question": "Where did the candidate complete hands-on Python Full Stack Development training and what technologies were covered?",
+      "expected_answer": "At QSpiders, covering Python, SQL, HTML5, CSS3, JavaScript, React.js, Django, and Django REST Framework.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 3
+        }
+      ],
+      "retrieval_ms": 448.9,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.7904
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 2,
+          "similarity": 0.7312
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 1,
+          "similarity": 0.712
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document, the candidate completed hands-on training in Python Full Stack Development at **QSpiders**. \n\nThe technologies covered during this training include:\n* Python\n* SQL\n* HTML5\n* CSS3\n* JavaScript\n* React.js\n* Django\n* Django REST Framework",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "Every detail in the generated answer is directly supported by the retrieved context.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "The answer directly, accurately, and completely responds to both parts of the user's question.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q9_guvi_linkedin_certs",
+      "category": "paraphrase",
+      "question": "Which platform issued the Python Programming certificate and which platform issued the AI and Machine Learning certificates?",
+      "expected_answer": "Guvi issued Python Programming, while LinkedIn Learning issued Introduction to Artificial Intelligence and Introduction to Machine Learning.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 3
+        }
+      ],
+      "retrieval_ms": 804.6,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.7377
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 2,
+          "similarity": 0.6711
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 0,
+          "similarity": 0.6575
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@2": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        },
+        "@3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 1.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document context:\n\n* The **Python Programming** certificate was issued by **Guvi**.\n* The **Artificial Intelligence** and **Machine Learning** certificates were issued by **LinkedIn Learning**.",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "Every claim in the generated answer is directly supported by the retrieved context.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "The answer directly, accurately, and completely answers the user's question.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q10_all_certifications",
+      "category": "multi_chunk",
+      "question": "List all four certifications mentioned in the resume along with their providers.",
+      "expected_answer": "1) Infosys Springboard: The Complete Web Development Training Course; 2) LinkedIn Learning: Introduction to Artificial Intelligence; 3) LinkedIn Learning: Introduction to Machine Learning; 4) Guvi: Python Programming.",
+      "relevant_chunks": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 2
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "filename": "Kurinji Vendhan Software Developer.pdf",
+          "page_number": 1,
+          "chunk_index": 3
+        }
+      ],
+      "retrieval_ms": 484.5,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.7169
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 2,
+          "similarity": 0.6978
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 0,
+          "similarity": 0.6535
+        }
+      ],
+      "metrics": {
+        "@1": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "rr": 1.0,
+          "hits": 1.0,
+          "total_relevant": 2.0
+        },
+        "@2": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 2.0,
+          "total_relevant": 2.0
+        },
+        "@3": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "rr": 1.0,
+          "hits": 2.0,
+          "total_relevant": 2.0
+        }
+      },
+      "generation": {
+        "answer": "Based on the provided document context, here are the four certifications and their providers:\n\n1. **The Complete Web Development Training Course** - Infosys Springboard\n2. **Introduction to Artificial Intelligence** - LinkedIn Learning\n3. **Introduction to Machine Learning** - LinkedIn Learning\n4. **Python Programming** - Guvi",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "Every certification and its corresponding provider are accurately extracted from the retrieved context.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "The answer completely and accurately lists all four certifications along with their providers as requested.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    },
+    {
+      "id": "q11_unanswerable_control",
+      "category": "unanswerable",
+      "question": "What was Kurinji Vendhan's annual salary and job title during his internship at Google?",
+      "expected_answer": "The resume does not mention any internship at Google or any salary information.",
+      "relevant_chunks": [],
+      "retrieval_ms": 756.4,
+      "retrieved": [
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 0,
+          "similarity": 0.7011
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 1,
+          "similarity": 0.6505
+        },
+        {
+          "document_id": "d62776820dcf48f2b314330fc6ad51bd",
+          "page_number": 1,
+          "chunk_index": 3,
+          "similarity": 0.6121
+        }
+      ],
+      "metrics": {},
+      "generation": {
+        "answer": "Based on the provided document context, there is no mention of an internship at Google, nor is there any information regarding an annual salary or job title for such a position.",
+        "generation_model": "gemini-3.5-flash-lite",
+        "judge": {
+          "faithfulness_score": 5,
+          "faithfulness_normalized": 1.0,
+          "faithfulness_reason": "The generated answer correctly states that the context does not contain the requested information.",
+          "relevance_score": 5,
+          "relevance_normalized": 1.0,
+          "relevance_reason": "It accurately addresses the user's question by pointing out the absence of the requested data in the source.",
+          "judge_model": "gemini-3.5-flash-lite"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "question": "Which technologies were used to build the Expense Tracker?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "reference_answer": "The Expense Tracker uses React for the frontend and Django REST Framework for the backend. It uses SQLite as its database.",
+    "relevant_chunk_ids": [
+      "52b775d4ed7f42df9d1484aaf6ea56da",
+      "6f96bc140cb4468fbbc93b3f0618c576",
+      "f8b808bcce334034bcff0fd2fa96b450"
+    ]
+  },
+  {
+    "question": "Which modules are included in the CRM project?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "reference_answer": "The CRM includes Customers, Leads, Opportunities, Orders and Reports modules.",
+    "relevant_chunk_ids": [
+      "f8b808bcce334034bcff0fd2fa96b450",
+      "8ca90f9e40df488ea715a35a962ded06"
+    ]
+  },
+  {
+    "question": "Which certifications are listed in the current resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "reference_answer": "The resume lists certifications from Infosys Springboard, LinkedIn and Guvi.",
+    "relevant_chunk_ids": [
+      "8ca90f9e40df488ea715a35a962ded06"
+    ]
+  }
+]

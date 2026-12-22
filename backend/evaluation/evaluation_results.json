@@ -1,0 +1,1834 @@
+{
+  "total_questions": 25,
+  "k_values": [
+    1,
+    2,
+    3
+  ],
+  "results": {
+    "dense": {
+      "averages": {
+        "precision@1": 0.56,
+        "recall@1": 0.4,
+        "mrr@1": 0.56,
+        "precision@2": 0.52,
+        "recall@2": 0.6833,
+        "mrr@2": 0.7,
+        "precision@3": 0.4267,
+        "recall@3": 0.8067,
+        "mrr@3": 0.7267
+      },
+      "questions": [
+        {
+          "question_number": 1,
+          "question": "Which programming languages are listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 0.5,
+            "mrr@2": 0.5,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 2,
+          "question": "Which backend frameworks are mentioned in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.3333333333333333
+          }
+        },
+        {
+          "question_number": 3,
+          "question": "Which technologies were used to build the Expense Tracker?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 4,
+          "question": "How many REST API endpoints were implemented in the Expense Tracker?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 5,
+          "question": "Which database technology is listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.0,
+            "recall@3": 0.0,
+            "mrr@3": 0.0
+          }
+        },
+        {
+          "question_number": 6,
+          "question": "Which frontend technologies are mentioned in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 0.3333333333333333,
+            "mrr@2": 0.5,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 0.6666666666666666,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 7,
+          "question": "What are the five core modules of the CRM system?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 8,
+          "question": "Which certifications are listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 9,
+          "question": "What professional training did the candidate complete at QSpiders?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 10,
+          "question": "What technologies and projects are mentioned in the old resume?",
+          "retrieved_chunk_ids": [
+            "6d2eb9706151424898c3f18e8671082b",
+            "c934b10b310942cc95e55dacba36fca8",
+            "8b05b6cb7fd74e62807759c71e0bc227"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "c934b10b310942cc95e55dacba36fca8",
+            "8b05b6cb7fd74e62807759c71e0bc227"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.25,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 1.0,
+            "recall@3": 0.75,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 11,
+          "question": "Compare the technical skills and projects in the old resume and the Software Developer resume.",
+          "retrieved_chunk_ids": [
+            "c934b10b310942cc95e55dacba36fca8",
+            "6d2eb9706151424898c3f18e8671082b",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "c934b10b310942cc95e55dacba36fca8",
+            "8b05b6cb7fd74e62807759c71e0bc227"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.25,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 0.5,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 12,
+          "question": "What is the candidate's educational qualification and degree specialization?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 13,
+          "question": "What authentication method is used in the Expense Tracker application?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 14,
+          "question": "How does the React frontend communicate with the Django backend?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 15,
+          "question": "What functionality does the CRM system provide?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 16,
+          "question": "Which reporting and export formats are supported by the CRM system?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 17,
+          "question": "Which version control tools does the candidate know?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 18,
+          "question": "Which SQL technology is mentioned in the candidate's technical skills?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 19,
+          "question": "Which online learning platforms provided certifications to the candidate?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 20,
+          "question": "What skills were covered in the candidate's Python Full Stack Development training?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 21,
+          "question": "What are the main differences between the old and current professional summaries?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "8b05b6cb7fd74e62807759c71e0bc227",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 0.5,
+            "mrr@3": 0.3333333333333333
+          }
+        },
+        {
+          "question_number": 22,
+          "question": "Which technical skills appear in both the old and current resumes?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6d2eb9706151424898c3f18e8671082b",
+            "8b05b6cb7fd74e62807759c71e0bc227"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 0.25,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 0.25,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 23,
+          "question": "What academic percentages are listed in the current Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 24,
+          "question": "What development frameworks and frontend libraries are listed in the current resume?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.0,
+            "recall@3": 0.0,
+            "mrr@3": 0.0
+          }
+        },
+        {
+          "question_number": 25,
+          "question": "What projects are described in the current Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 0.5,
+            "mrr@3": 1.0
+          }
+        }
+      ]
+    },
+    "hybrid": {
+      "averages": {
+        "precision@1": 0.8,
+        "recall@1": 0.5833,
+        "mrr@1": 0.8,
+        "precision@2": 0.54,
+        "recall@2": 0.7033,
+        "mrr@2": 0.82,
+        "precision@3": 0.4133,
+        "recall@3": 0.7667,
+        "mrr@3": 0.8333
+      },
+      "questions": [
+        {
+          "question_number": 1,
+          "question": "Which programming languages are listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 2,
+          "question": "Which backend frameworks are mentioned in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.0,
+            "recall@3": 0.0,
+            "mrr@3": 0.0
+          }
+        },
+        {
+          "question_number": 3,
+          "question": "Which technologies were used to build the Expense Tracker?",
+          "retrieved_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 4,
+          "question": "How many REST API endpoints were implemented in the Expense Tracker?",
+          "retrieved_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 5,
+          "question": "Which database technology is listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.0,
+            "recall@3": 0.0,
+            "mrr@3": 0.0
+          }
+        },
+        {
+          "question_number": 6,
+          "question": "Which frontend technologies are mentioned in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.3333333333333333,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 0.3333333333333333,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 0.6666666666666666,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 7,
+          "question": "What are the five core modules of the CRM system?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 8,
+          "question": "Which certifications are listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 9,
+          "question": "What professional training did the candidate complete at QSpiders?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 10,
+          "question": "What technologies and projects are mentioned in the old resume?",
+          "retrieved_chunk_ids": [
+            "6d2eb9706151424898c3f18e8671082b",
+            "8b05b6cb7fd74e62807759c71e0bc227",
+            "c934b10b310942cc95e55dacba36fca8"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "c934b10b310942cc95e55dacba36fca8",
+            "8b05b6cb7fd74e62807759c71e0bc227"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.25,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 1.0,
+            "recall@3": 0.75,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 11,
+          "question": "Compare the technical skills and projects in the old resume and the Software Developer resume.",
+          "retrieved_chunk_ids": [
+            "6d2eb9706151424898c3f18e8671082b",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "c934b10b310942cc95e55dacba36fca8",
+            "8b05b6cb7fd74e62807759c71e0bc227"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.25,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 0.25,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 0.25,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 12,
+          "question": "What is the candidate's educational qualification and degree specialization?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 13,
+          "question": "What authentication method is used in the Expense Tracker application?",
+          "retrieved_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 14,
+          "question": "How does the React frontend communicate with the Django backend?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 15,
+          "question": "What functionality does the CRM system provide?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 16,
+          "question": "Which reporting and export formats are supported by the CRM system?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 17,
+          "question": "Which version control tools does the candidate know?",
+          "retrieved_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 18,
+          "question": "Which SQL technology is mentioned in the candidate's technical skills?",
+          "retrieved_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 19,
+          "question": "Which online learning platforms provided certifications to the candidate?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 20,
+          "question": "What skills were covered in the candidate's Python Full Stack Development training?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 21,
+          "question": "What are the main differences between the old and current professional summaries?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "8b05b6cb7fd74e62807759c71e0bc227",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 0.5,
+            "mrr@3": 0.3333333333333333
+          }
+        },
+        {
+          "question_number": 22,
+          "question": "Which technical skills appear in both the old and current resumes?",
+          "retrieved_chunk_ids": [
+            "6d2eb9706151424898c3f18e8671082b",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.25,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 0.5,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 23,
+          "question": "What academic percentages are listed in the current Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 24,
+          "question": "What development frameworks and frontend libraries are listed in the current resume?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.0,
+            "recall@3": 0.0,
+            "mrr@3": 0.0
+          }
+        },
+        {
+          "question_number": 25,
+          "question": "What projects are described in the current Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 0.5,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 0.5,
+            "mrr@3": 0.5
+          }
+        }
+      ]
+    },
+    "hybrid_v3": {
+      "averages": {
+        "precision@1": 0.68,
+        "recall@1": 0.4633,
+        "mrr@1": 0.68,
+        "precision@2": 0.54,
+        "recall@2": 0.6933,
+        "mrr@2": 0.74,
+        "precision@3": 0.4533,
+        "recall@3": 0.8267,
+        "mrr@3": 0.78
+      },
+      "questions": [
+        {
+          "question_number": 1,
+          "question": "Which programming languages are listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 2,
+          "question": "Which backend frameworks are mentioned in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.3333333333333333
+          }
+        },
+        {
+          "question_number": 3,
+          "question": "Which technologies were used to build the Expense Tracker?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 4,
+          "question": "How many REST API endpoints were implemented in the Expense Tracker?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 5,
+          "question": "Which database technology is listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.0,
+            "recall@3": 0.0,
+            "mrr@3": 0.0
+          }
+        },
+        {
+          "question_number": 6,
+          "question": "Which frontend technologies are mentioned in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.3333333333333333,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 0.3333333333333333,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 0.6666666666666666,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 7,
+          "question": "What are the five core modules of the CRM system?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 8,
+          "question": "Which certifications are listed in the Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 9,
+          "question": "What professional training did the candidate complete at QSpiders?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 10,
+          "question": "What technologies and projects are mentioned in the old resume?",
+          "retrieved_chunk_ids": [
+            "6d2eb9706151424898c3f18e8671082b",
+            "8b05b6cb7fd74e62807759c71e0bc227",
+            "c934b10b310942cc95e55dacba36fca8"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "c934b10b310942cc95e55dacba36fca8",
+            "8b05b6cb7fd74e62807759c71e0bc227"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.25,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 1.0,
+            "recall@3": 0.75,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 11,
+          "question": "Compare the technical skills and projects in the old resume and the Software Developer resume.",
+          "retrieved_chunk_ids": [
+            "6d2eb9706151424898c3f18e8671082b",
+            "759d5f156207444abfae8bdeb72b0132",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "c934b10b310942cc95e55dacba36fca8",
+            "8b05b6cb7fd74e62807759c71e0bc227"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.25,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 0.5,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 12,
+          "question": "What is the candidate's educational qualification and degree specialization?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 13,
+          "question": "What authentication method is used in the Expense Tracker application?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 14,
+          "question": "How does the React frontend communicate with the Django backend?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 15,
+          "question": "What functionality does the CRM system provide?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 16,
+          "question": "Which reporting and export formats are supported by the CRM system?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 17,
+          "question": "Which version control tools does the candidate know?",
+          "retrieved_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 18,
+          "question": "Which SQL technology is mentioned in the candidate's technical skills?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 0.5,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 0.5
+          }
+        },
+        {
+          "question_number": 19,
+          "question": "Which online learning platforms provided certifications to the candidate?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 20,
+          "question": "What skills were covered in the candidate's Python Full Stack Development training?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 1.0,
+            "mrr@1": 1.0,
+            "precision@2": 0.5,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 21,
+          "question": "What are the main differences between the old and current professional summaries?",
+          "retrieved_chunk_ids": [
+            "8ca90f9e40df488ea715a35a962ded06",
+            "8b05b6cb7fd74e62807759c71e0bc227",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 0.5,
+            "mrr@3": 0.3333333333333333
+          }
+        },
+        {
+          "question_number": 22,
+          "question": "Which technical skills appear in both the old and current resumes?",
+          "retrieved_chunk_ids": [
+            "6d2eb9706151424898c3f18e8671082b",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "759d5f156207444abfae8bdeb72b0132"
+          ],
+          "relevant_chunk_ids": [
+            "759d5f156207444abfae8bdeb72b0132",
+            "6d2eb9706151424898c3f18e8671082b",
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.25,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 0.5,
+            "mrr@2": 1.0,
+            "precision@3": 1.0,
+            "recall@3": 0.75,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 23,
+          "question": "What academic percentages are listed in the current Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "relevant_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 1.0,
+            "recall@1": 0.5,
+            "mrr@1": 1.0,
+            "precision@2": 1.0,
+            "recall@2": 1.0,
+            "mrr@2": 1.0,
+            "precision@3": 0.6666666666666666,
+            "recall@3": 1.0,
+            "mrr@3": 1.0
+          }
+        },
+        {
+          "question_number": 24,
+          "question": "What development frameworks and frontend libraries are listed in the current resume?",
+          "retrieved_chunk_ids": [
+            "f8b808bcce334034bcff0fd2fa96b450",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "52b775d4ed7f42df9d1484aaf6ea56da"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.0,
+            "recall@3": 0.0,
+            "mrr@3": 0.0
+          }
+        },
+        {
+          "question_number": 25,
+          "question": "What projects are described in the current Software Developer resume?",
+          "retrieved_chunk_ids": [
+            "52b775d4ed7f42df9d1484aaf6ea56da",
+            "8ca90f9e40df488ea715a35a962ded06",
+            "6f96bc140cb4468fbbc93b3f0618c576"
+          ],
+          "relevant_chunk_ids": [
+            "6f96bc140cb4468fbbc93b3f0618c576",
+            "f8b808bcce334034bcff0fd2fa96b450"
+          ],
+          "metrics": {
+            "precision@1": 0.0,
+            "recall@1": 0.0,
+            "mrr@1": 0.0,
+            "precision@2": 0.0,
+            "recall@2": 0.0,
+            "mrr@2": 0.0,
+            "precision@3": 0.3333333333333333,
+            "recall@3": 0.5,
+            "mrr@3": 0.3333333333333333
+          }
+        }
+      ]
+    }
+  }
+}

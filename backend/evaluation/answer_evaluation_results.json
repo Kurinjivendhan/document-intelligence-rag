@@ -1,0 +1,59 @@
+{
+    "total_questions": 3,
+    "completed_questions": 3,
+    "average_scores": {
+        "correctness": 4.67,
+        "faithfulness": 5.0,
+        "relevance": 5.0
+    },
+    "results": [
+        {
+            "question": "Which technologies were used to build the Expense Tracker?",
+            "generated_answer": "Based on the provided document, the Expense Tracker was built using the following technologies:\n\n* React.js\n* Django\n* Django REST Framework\n* SQL",
+            "reference_answer": "The Expense Tracker uses React for the frontend and Django REST Framework for the backend. It uses SQLite as its database.",
+            "retrieved_chunk_ids": [
+                "6f96bc140cb4468fbbc93b3f0618c576",
+                "f8b808bcce334034bcff0fd2fa96b450",
+                "8ca90f9e40df488ea715a35a962ded06"
+            ],
+            "scores": {
+                "correctness": 4,
+                "faithfulness": 5,
+                "relevance": 5,
+                "reason": "The generated answer accurately identifies the technologies used to build the Expense Tracker based on the context (React.js, Django, Django REST Framework, SQL). It closely aligns with the reference answer, though it includes SQL rather than specifically naming SQLite, which is fully supported by the context."
+            }
+        },
+        {
+            "question": "Which modules are included in the CRM project?",
+            "generated_answer": "Based on the provided document, the Customer Relationship Management (CRM) System includes 5 core modules:\n\n1. Customers\n2. Leads\n3. Opportunities\n4. Orders\n5. Reports",
+            "reference_answer": "The CRM includes Customers, Leads, Opportunities, Orders and Reports modules.",
+            "retrieved_chunk_ids": [
+                "f8b808bcce334034bcff0fd2fa96b450",
+                "8ca90f9e40df488ea715a35a962ded06",
+                "52b775d4ed7f42df9d1484aaf6ea56da"
+            ],
+            "scores": {
+                "correctness": 5,
+                "faithfulness": 5,
+                "relevance": 5,
+                "reason": "The generated answer accurately lists all 5 modules (Customers, Leads, Opportunities, Orders, and Reports) included in the CRM project, matching both the reference answer and the retrieved context directly."
+            }
+        },
+        {
+            "question": "Which certifications are listed in the current resume?",
+            "generated_answer": "Based on the provided document context, the following certifications are listed:\n\n* **Infosys Springboard:** The Complete Web Development Training Course\n* **LinkedIn Learning:** Introduction to Artificial Intelligence\n* **LinkedIn Learning:** Introduction to Machine Learning\n* **Guvi:** Python Programming",
+            "reference_answer": "The resume lists certifications from Infosys Springboard, LinkedIn and Guvi.",
+            "retrieved_chunk_ids": [
+                "8ca90f9e40df488ea715a35a962ded06",
+                "f8b808bcce334034bcff0fd2fa96b450",
+                "52b775d4ed7f42df9d1484aaf6ea56da"
+            ],
+            "scores": {
+                "correctness": 5,
+                "faithfulness": 5,
+                "relevance": 5,
+                "reason": "The generated answer accurately lists all the certifications found in the retrieved context, perfectly matching the reference answer while being completely faithful to the context and directly answering the question."
+            }
+        }
+    ]
+}

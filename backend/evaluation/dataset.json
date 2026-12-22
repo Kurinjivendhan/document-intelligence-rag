@@ -1,0 +1,128 @@
+
+[
+  {
+    "question": "Which programming languages are listed in the Software Developer resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["52b775d4ed7f42df9d1484aaf6ea56da", "6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "Which backend frameworks are mentioned in the Software Developer resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "Which technologies were used to build the Expense Tracker?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576", "f8b808bcce334034bcff0fd2fa96b450"]
+  },
+  {
+    "question": "How many REST API endpoints were implemented in the Expense Tracker?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "Which database technology is listed in the Software Developer resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "Which frontend technologies are mentioned in the Software Developer resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["52b775d4ed7f42df9d1484aaf6ea56da", "6f96bc140cb4468fbbc93b3f0618c576", "8ca90f9e40df488ea715a35a962ded06"]
+  },
+  {
+    "question": "What are the five core modules of the CRM system?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["f8b808bcce334034bcff0fd2fa96b450"]
+  },
+  {
+    "question": "Which certifications are listed in the Software Developer resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["8ca90f9e40df488ea715a35a962ded06"]
+  },
+  {
+    "question": "What professional training did the candidate complete at QSpiders?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["8ca90f9e40df488ea715a35a962ded06"]
+  },
+  {
+    "question": "What technologies and projects are mentioned in the old resume?",
+    "document_ids": ["1f75688ae553467fbd04521b50c27d6c"],
+    "relevant_chunk_ids": ["759d5f156207444abfae8bdeb72b0132", "6d2eb9706151424898c3f18e8671082b", "c934b10b310942cc95e55dacba36fca8", "8b05b6cb7fd74e62807759c71e0bc227"]
+  },
+  {
+    "question": "Compare the technical skills and projects in the old resume and the Software Developer resume.",
+    "document_ids": ["1f75688ae553467fbd04521b50c27d6c", "bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["759d5f156207444abfae8bdeb72b0132","6d2eb9706151424898c3f18e8671082b","c934b10b310942cc95e55dacba36fca8","8b05b6cb7fd74e62807759c71e0bc227"]
+  },
+  {
+    "question": "What is the candidate's educational qualification and degree specialization?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["52b775d4ed7f42df9d1484aaf6ea56da"]
+  },
+  {
+    "question": "What authentication method is used in the Expense Tracker application?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "How does the React frontend communicate with the Django backend?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576", "f8b808bcce334034bcff0fd2fa96b450"]
+  },
+  {
+    "question": "What functionality does the CRM system provide?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["f8b808bcce334034bcff0fd2fa96b450"]
+  },
+  {
+    "question": "Which reporting and export formats are supported by the CRM system?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["f8b808bcce334034bcff0fd2fa96b450", "8ca90f9e40df488ea715a35a962ded06"]
+  },
+  {
+    "question": "Which version control tools does the candidate know?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "Which SQL technology is mentioned in the candidate's technical skills?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "Which online learning platforms provided certifications to the candidate?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["8ca90f9e40df488ea715a35a962ded06"]
+  },
+  {
+    "question": "What skills were covered in the candidate's Python Full Stack Development training?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["8ca90f9e40df488ea715a35a962ded06"]
+  },
+  {
+    "question": "What are the main differences between the old and current professional summaries?",
+    "document_ids": ["1f75688ae553467fbd04521b50c27d6c", "bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["759d5f156207444abfae8bdeb72b0132", "52b775d4ed7f42df9d1484aaf6ea56da"]
+  },
+  {
+    "question": "Which technical skills appear in both the old and current resumes?",
+    "document_ids": ["1f75688ae553467fbd04521b50c27d6c", "bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["759d5f156207444abfae8bdeb72b0132", "6d2eb9706151424898c3f18e8671082b", "52b775d4ed7f42df9d1484aaf6ea56da", "6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "What academic percentages are listed in the current Software Developer resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["52b775d4ed7f42df9d1484aaf6ea56da", "6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "What development frameworks and frontend libraries are listed in the current resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576"]
+  },
+  {
+    "question": "What projects are described in the current Software Developer resume?",
+    "document_ids": ["bf0ca0f413d942cfbe95ce4aa41761b5"],
+    "relevant_chunk_ids": ["6f96bc140cb4468fbbc93b3f0618c576", "f8b808bcce334034bcff0fd2fa96b450"]
+  }
+]
